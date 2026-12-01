@@ -690,10 +690,10 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.27.1"
 
-"@babel/runtime@^8.1.2":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-8.1.2.tgz#bd9ea684a4b44d520b50ceb2d5f9180b6b282978"
-  integrity sha512-Ay6HdEKZJAeGs6KKJ/ezCK5ssjFmkvUiR0TEGv/B1abyjLWrQ2RU+M507Ppk0NikhvVFhlEFC1/rHfCiYqSUcw==
+"@babel/runtime@^8.1.4":
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-8.1.4.tgz#91f8ce4f393c585c4aca14ca33f8d6664fcf6f96"
+  integrity sha512-bJicjBos1Jtm3LT39yhIHiG9aI2MSwnUnRdZi/yms/QfJ4Jl53MzwmvZsdn04RwBhi9Re6Ot8vt5QZTThC5vQA==
 
 "@babel/template@^7.25.9":
   version "7.25.9"
